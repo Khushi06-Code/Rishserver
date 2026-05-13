@@ -1,0 +1,39 @@
+.menu-page {
+    min-height: 100vh;
+    background: var(--color-bg);
+    padding-bottom: 4rem;
+}
+
+.menu-page-header {
+    text-align: center;
+    padding: 8rem 2rem 4rem;
+    background: linear-gradient(180deg, var(--color-surface) 0%, var(--color-bg) 100%);
+    border-bottom: 1px solid var(--color-border);
+}
+
+.menu-title {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+    color: var(--color-text-main);
+}
+
+.menu-subtitle {
+    font-size: 1.2rem;
+    color: var(--color-text-muted);
+}
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 2.5rem;
+    max-width: 1200px;
+    margin: 4rem auto 0;
+    padding: 0 2rem;
+}
+
+.loading-state {
+    text-align: center;
+    padding: 5rem;
+    font-size: 1.5rem;
+    color: var(--color-text-muted);
+}
